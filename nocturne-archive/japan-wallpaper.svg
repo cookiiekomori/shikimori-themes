@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#181317"/><stop offset=".56" stop-color="#302129"/><stop offset="1" stop-color="#513039"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#b77576" stop-opacity=".33"/><stop offset="1" stop-color="#68323f" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ground" x2="0" y2="1"><stop stop-color="#33252b"/><stop offset="1" stop-color="#151216"/></linearGradient>
+ <linearGradient id="veil"><stop stop-color="#151215" stop-opacity="0"/><stop offset=".27" stop-color="#171317" stop-opacity=".66"/><stop offset=".7" stop-color="#171317" stop-opacity=".66"/><stop offset="1" stop-color="#151215" stop-opacity="0"/></linearGradient>
+ <linearGradient id="fade" x2="0" y2="1"><stop stop-color="#151215" stop-opacity=".03"/><stop offset=".72" stop-color="#151215" stop-opacity="0"/><stop offset="1" stop-color="#151215" stop-opacity=".35"/></linearGradient>
+ <g id="pine" fill="#19151a"><path d="M-5 0C-8-45-4-86 0-139L8-139C4-90 9-44 12 0ZM2-99Q-29-102-56-121Q-25-114-22-124Q-43-139-69-140Q-41-151-20-146Q-9-172 3-174Q6-150 27-148Q48-150 64-138Q34-137 19-124Q37-119 53-121Q21-102 5-99Z M1-65Q-25-66-43-78Q-31-80-21-83Q-38-99-57-105Q-23-112-2-102Q22-110 41-99Q28-94 22-84Q42-83 58-73Q25-72 7-64Z"/></g>
+</defs>
+<rect width="1920" height="1080" fill="url(#sky)"/>
+<ellipse cx="1765" cy="320" rx="395" ry="315" fill="url(#halo)"/>
+<ellipse cx="130" cy="480" rx="315" ry="300" fill="url(#halo)" opacity=".55"/>
+<circle cx="1779" cy="240" r="79" fill="#b57b79" opacity=".66"/>
+<circle cx="1779" cy="240" r="83" fill="none" stroke="#99646b" stroke-opacity=".28"/>
+<!-- fine cloud bands -->
+<g fill="#9c696c" opacity=".12"><path d="M0 238Q100 217 201 238T432 238V242H0Z"/><path d="M1509 350Q1632 337 1730 351T1920 350V354H1509Z"/><path d="M1512 382Q1640 371 1740 381T1920 384V387H1512Z"/></g>
+<!-- distant rounded ridges -->
+<path d="M0 570 74 518 146 540 230 477 336 550 417 479 512 541 700 470 850 542 1000 503 1100 562 1240 505 1330 493 1450 555 1518 521 1646 464 1750 524 1920 467V1080H0Z" fill="#50313c" opacity=".62"/>
+<path d="M0 620 110 556 209 602 320 541 424 603 529 576 640 625 755 581 861 632 1000 579 1104 628 1200 587 1320 634 1420 596 1560 647 1680 590 1800 655 1920 592V1080H0Z" fill="#35252e"/>
+<!-- Mount Fuji — visible on right gutter -->
+<path d="M1398 736Q1514 640 1573 578L1679 449Q1743 355 1795 298L1820 307Q1856 365 1877 411L1920 491V746Z" fill="#281e28"/>
+<path d="M1750 350 1795 298 1820 307 1851 367 1831 358 1815 366 1799 345 1779 370 1763 355 1743 380 1732 374Z" fill="#b0928b" opacity=".72"/>
+<path d="M1795 298 1787 386 1744 507 1689 628 1540 736H1398Q1514 640 1573 578L1679 449Q1743 355 1795 298Z" fill="#4a303a" opacity=".63"/>
+<path d="M1750 350 1795 298 1791 345 1763 355 1743 380 1732 374Z" fill="#d2a29a" opacity=".52"/>
+<!-- lake, reflective lines and closer hills -->
+<path d="M0 711Q194 690 348 715T720 714T1100 714T1510 724T1920 705V1080H0Z" fill="url(#ground)"/>
+<g fill="none" stroke="#a56a73" stroke-width="2.1" opacity=".14"><path d="M1648 752H1896"/><path d="M1709 780H1908"/><path d="M1606 816H1807"/><path d="M1710 834H1912"/><path d="M64 782H268"/><path d="M18 819H193"/></g>
+<!-- Torii: two gently curved lintels and traditional pillars -->
+<g transform="translate(145 575)" opacity=".91">
+ <path d="M-94 32Q0 45 94 32L89 46Q0 58-89 46Z" fill="#1c171c"/>
+ <path d="M-69 42-58 42-48 247-63 249Z M58 42H69L62 249 47 247Z" fill="#281b20" stroke="#493037" stroke-width="1.2"/>
+ <path d="M-77 78H77V92H-77Z" fill="#261b21"/>
+ <rect x="-7" y="46" width="14" height="36" rx="1" fill="#56303c"/>
+ <path d="M-108 18Q-78 24-64 24H64Q78 24 108 18L102 34Q0 46-102 34Z" fill="#22181d"/>
+ <path d="M-116 10Q-89 18-61 18H61Q89 18 116 10L111 21Q0 35-111 21Z" fill="#603440"/>
+ <path d="M-70 231H-43V250H-75Z M43 231H70L75 250H43Z" fill="#171419"/>
+</g>
+<!-- front ground -->
+<path d="M0 826Q85 800 158 823Q215 842 296 814L377 883 0 1080Z" fill="#19151a"/>
+<path d="M1920 805Q1838 817 1789 791Q1737 815 1654 823L1558 891V1080H1920Z" fill="#1a151b"/>
+<g opacity=".82"><use href="#pine" transform="translate(34 841) scale(.9 1.2)"/><use href="#pine" transform="translate(248 840) scale(.58 .75)"/><use href="#pine" transform="translate(1895 849) scale(.95 1.42)"/><use href="#pine" transform="translate(1771 867) scale(.65 .85)"/></g>
+<!-- hanging pine boughs, framing upper corners -->
+<g fill="#19151b" opacity=".84"><path d="M0 0H330L271 20 221 28 153 38 125 64 83 63 48 93 0 108Z"/><path d="M0 60 41 52 79 58 112 50 141 56 94 66 66 84 31 88 0 103Z"/><path d="M1920 0H1633L1681 32 1739 28 1782 47 1814 44 1851 86 1896 95 1920 120Z"/></g>
+<!-- sparse stars and mist -->
+<g fill="#e1b5b0" opacity=".36"><circle cx="67" cy="163" r="1.5"/><circle cx="183" cy="111" r="1.3"/><circle cx="258" cy="209" r="1.2"/><circle cx="1649" cy="112" r="1.6"/><circle cx="1867" cy="130" r="1.5"/><circle cx="1730" cy="168" r="1.2"/><circle cx="41" cy="286" r=".9"/></g>
+<rect width="1920" height="1080" fill="url(#veil)"/>
+<rect width="1920" height="1080" fill="url(#fade)"/>
+</svg>
