@@ -27,3 +27,10 @@
 A collection of custom Shikimori themes by cookiiekomori. Nocturne Archive is a dark burgundy theme with Japanese-inspired visuals and filmstrip poster frames. Paste the CSS import above into your Shikimori custom style.
 
 
+## Сообщество / Community
+
+[![Discord — ATRIUM](https://img.shields.io/badge/DISCORD-ATRIUM-7C2437?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ZSUpv25GRz)
+
+Общение, аниме, игры и обсуждение авторских проектов — [присоединиться к ATRIUM](https://discord.gg/ZSUpv25GRz).
+
+Chat, anime, gaming and community projects — [join ATRIUM](https://discord.gg/ZSUpv25GRz).
