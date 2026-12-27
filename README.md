@@ -1,10 +1,16 @@
 # Shikimori Themes
 
+![Shikimori Themes](cover.jpg)
+
 Коллекция авторских тем Шикимори от cookiiekomori.
 
 ## Nocturne Archive
 
 Тёмное бордовое оформление с японскими мотивами, плёночными рамками и единым стилем профиля и страниц каталога.
+
+### Концепт оформления
+
+![Концепт Nocturne Archive](nocturne-preview.jpg)
 
 ### Установка
 
@@ -17,3 +23,4 @@
 ---
 
 A collection of custom Shikimori themes by cookiiekomori. Nocturne Archive is a dark burgundy theme with Japanese-inspired visuals and filmstrip poster frames. Paste the CSS import above into your Shikimori custom style.
+
